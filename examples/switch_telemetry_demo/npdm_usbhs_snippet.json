@@ -1,0 +1,8 @@
+{
+  "_comment": "Merge \"usb:hs\" into your Switch application NPDM kernel/service_access list when packaging as an NSP (hbmenu NRO inherits usb:hs on modern Atmosphere when available).",
+  "service_access": [
+    "appletOE",
+    "hid",
+    "usb:hs"
+  ]
+}
